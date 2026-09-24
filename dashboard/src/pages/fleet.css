@@ -1,0 +1,532 @@
+/* =========================================================
+   URBAN EYE AI — FLEET MONITORING
+   ========================================================= */
+
+.fleet-page {
+  width: 100%;
+  padding: 30px 34px 40px;
+  box-sizing: border-box;
+  color: #12304a;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+.fleet-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.fleet-eyebrow {
+  margin: 0 0 7px;
+  color: #6f8498;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fleet-page-header h1 {
+  margin: 0;
+  color: #102a43;
+  font-size: 32px;
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.fleet-subtitle {
+  margin: 9px 0 0;
+  color: #61758a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================
+   LIVE INDICATOR
+   ========================= */
+
+.fleet-live-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 14px;
+
+  border: 1px solid #cfe7d8;
+  border-radius: 20px;
+
+  background: #f4fbf6;
+  color: #16803c;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+
+  white-space: nowrap;
+}
+
+.fleet-live-dot {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #20b55a;
+
+  box-shadow:
+    0 0 0 5px #dcf6e5;
+}
+
+/* =========================
+   ERROR
+   ========================= */
+
+.fleet-error {
+  margin-bottom: 20px;
+
+  padding: 13px 16px;
+
+  border: 1px solid #f0c7c3;
+  border-left: 4px solid #b42318;
+  border-radius: 6px;
+
+  background: #fff7f6;
+  color: #7a271a;
+
+  font-size: 13px;
+}
+
+/* =========================
+   STATISTICS
+   ========================= */
+
+.fleet-stat-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+.fleet-stat-card {
+  min-height: 132px;
+
+  padding: 20px;
+
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  box-sizing: border-box;
+}
+
+.fleet-stat-label {
+  display: block;
+
+  color: #71869a;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.fleet-stat-value {
+  display: block;
+
+  margin-top: 13px;
+
+  color: #12304a;
+
+  font-size: 32px;
+  font-weight: 750;
+
+  line-height: 1;
+}
+
+.fleet-stat-note {
+  display: block;
+
+  margin-top: 11px;
+
+  color: #7b8d9f;
+
+  font-size: 11px;
+
+  line-height: 1.45;
+}
+
+/* =========================
+   MAIN PANEL
+   ========================= */
+
+.fleet-panel {
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+.fleet-panel-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 21px 22px;
+
+  border-bottom: 1px solid #e1e6eb;
+}
+
+.fleet-panel-label {
+  margin: 0 0 6px;
+
+  color: #71869a;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+.fleet-panel-header h2 {
+  margin: 0;
+
+  color: #12304a;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.fleet-refresh {
+  color: #71869a;
+
+  font-size: 12px;
+}
+
+/* =========================
+   TABLE
+   ========================= */
+
+.fleet-table-wrap {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+.fleet-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 900px;
+}
+
+.fleet-table th {
+  padding: 13px 16px;
+
+  border-bottom: 1px solid #dfe5ea;
+
+  background: #f4f6f8;
+
+  color: #607589;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+.fleet-table td {
+  padding: 15px 16px;
+
+  border-bottom: 1px solid #edf0f2;
+
+  color: #40566a;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+}
+
+.fleet-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.fleet-table tbody tr:hover {
+  background: #f8fafb;
+}
+
+/* =========================
+   BUS ID
+   ========================= */
+
+.fleet-bus-id {
+  color: #005a9c;
+
+  font-weight: 800;
+}
+
+/* =========================
+   EVENT COUNT
+   ========================= */
+
+.fleet-event-count {
+  display: inline-flex;
+
+  min-width: 28px;
+
+  justify-content: center;
+
+  padding: 4px 8px;
+
+  border-radius: 4px;
+
+  background: #eaf3f8;
+
+  color: #005a9c;
+
+  font-weight: 800;
+}
+
+/* =========================
+   SEVERITY
+   ========================= */
+
+.fleet-badge,
+.fleet-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 4px 8px;
+
+  border-radius: 4px;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.4px;
+}
+
+.fleet-badge.critical {
+  background: #fde8e7;
+  color: #b42318;
+}
+
+.fleet-badge.high {
+  background: #fff0e0;
+  color: #b7791f;
+}
+
+.fleet-badge.medium {
+  background: #fff8df;
+  color: #8a6700;
+}
+
+.fleet-badge.normal {
+  background: #eaf6ee;
+  color: #16803c;
+}
+
+/* =========================
+   STATUS
+   ========================= */
+
+.fleet-status.new {
+  background: #fde8e7;
+  color: #b42318;
+}
+
+.fleet-status.acknowledged {
+  background: #fff8df;
+  color: #8a6700;
+}
+
+.fleet-status.resolved {
+  background: #eaf6ee;
+  color: #16803c;
+}
+
+/* =========================
+   EMPTY STATE
+   ========================= */
+
+.fleet-empty {
+  min-height: 270px;
+
+  padding: 50px 24px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+.fleet-empty-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 15px;
+
+  border-radius: 12px;
+
+  background: #eaf3f8;
+
+  color: #005a9c;
+
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.fleet-empty h3 {
+  margin: 0;
+
+  color: #12304a;
+
+  font-size: 18px;
+}
+
+.fleet-empty p {
+  max-width: 520px;
+
+  margin: 9px 0 0;
+
+  color: #71869a;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+/* =========================
+   INFORMATION CARDS
+   ========================= */
+
+.fleet-info-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+
+  margin-top: 22px;
+}
+
+.fleet-info-card {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 15px;
+
+  padding: 20px;
+
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+
+  background: #ffffff;
+}
+
+.fleet-info-icon {
+  width: 38px;
+  height: 38px;
+
+  flex: 0 0 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #eaf6ee;
+
+  color: #16803c;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.fleet-info-icon.blue {
+  background: #eaf3f8;
+  color: #005a9c;
+}
+
+.fleet-info-card h3 {
+  margin: 0 0 6px;
+
+  color: #12304a;
+
+  font-size: 15px;
+}
+
+.fleet-info-card p {
+  margin: 0;
+
+  color: #71869a;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 1000px) {
+
+  .fleet-stat-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .fleet-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+
+  .fleet-page {
+    padding: 22px 16px 30px;
+  }
+
+  .fleet-page-header {
+    flex-direction: column;
+  }
+
+  .fleet-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}

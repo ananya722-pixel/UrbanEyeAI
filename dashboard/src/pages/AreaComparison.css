@@ -1,0 +1,533 @@
+/* =========================================================
+   URBAN EYE AI — AREA COMPARISON
+   ========================================================= */
+
+.area-comparison-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.area-comparison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.area-comparison-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.area-comparison-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #8a9bb0;
+  text-transform: uppercase;
+}
+
+.area-comparison-title {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #12304a;
+}
+
+.area-comparison-subtitle {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.area-comparison-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid #d7dee5;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.area-comparison-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16803c;
+}
+
+
+/* =========================================================
+   ERROR / LOADING
+   ========================================================= */
+
+.area-comparison-message {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #64748b;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.area-comparison-error {
+  color: #b42318;
+  background: #fff7f6;
+  border-color: #f0c7c3;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.area-comparison-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.area-summary-card {
+  min-height: 120px;
+  padding: 18px;
+  box-sizing: border-box;
+
+  background: #ffffff;
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+}
+
+.area-summary-label {
+  margin: 0 0 10px;
+  color: #718096;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.area-summary-value {
+  margin: 0;
+  color: #12304a;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.area-summary-description {
+  margin: 10px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   MAIN GRID
+   ========================================================= */
+
+.area-comparison-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  gap: 20px;
+  align-items: start;
+}
+
+
+/* =========================================================
+   PANEL
+   ========================================================= */
+
+.area-comparison-panel {
+  background: #ffffff;
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.area-comparison-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.area-comparison-panel-title {
+  margin: 0;
+  color: #12304a;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.area-comparison-panel-subtitle {
+  margin: 5px 0 0;
+  color: #718096;
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   AREA TABLE
+   ========================================================= */
+
+.area-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.area-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.area-table th {
+  padding: 13px 16px;
+  background: #f4f6f8;
+  border-bottom: 1px solid #d7dee5;
+
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.area-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #edf0f3;
+
+  color: #334155;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.area-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.area-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.area-name {
+  color: #12304a;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   EVENT COUNT
+   ========================================================= */
+
+.area-event-count {
+  display: inline-flex;
+  min-width: 30px;
+  height: 26px;
+  padding: 0 8px;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 5px;
+  background: #eaf3f8;
+
+  color: #005a9c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   SEVERITY
+   ========================================================= */
+
+.area-severity {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 5px;
+
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.area-severity.normal {
+  background: #eef7f1;
+  color: #16803c;
+}
+
+.area-severity.medium {
+  background: #fff8e8;
+  color: #9a6700;
+}
+
+.area-severity.high {
+  background: #fff0ee;
+  color: #b42318;
+}
+
+.area-severity.critical {
+  background: #fce8e6;
+  color: #8f1d14;
+}
+
+
+/* =========================================================
+   AREA BREAKDOWN
+   ========================================================= */
+
+.area-breakdown {
+  padding: 20px;
+}
+
+.area-breakdown-item {
+  margin-bottom: 20px;
+}
+
+.area-breakdown-item:last-child {
+  margin-bottom: 0;
+}
+
+.area-breakdown-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.area-breakdown-name {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.area-breakdown-value {
+  color: #12304a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.area-progress-track {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+
+  border-radius: 4px;
+  background: #e9eef3;
+}
+
+.area-progress-bar {
+  height: 100%;
+  min-width: 2px;
+
+  border-radius: 4px;
+  background: #005a9c;
+
+  transition: width 0.3s ease;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.area-empty-state {
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.area-empty-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+  background: #eaf3f8;
+
+  color: #005a9c;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.area-empty-state h3 {
+  margin: 0 0 8px;
+  color: #12304a;
+  font-size: 16px;
+}
+
+.area-empty-state p {
+  max-width: 430px;
+  margin: 0 auto;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   LOCATION DETAILS
+   ========================================================= */
+
+.area-location-card {
+  padding: 18px 20px;
+  border-top: 1px solid #e5eaf0;
+}
+
+.area-location-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 9px 0;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.area-location-row:last-child {
+  border-bottom: none;
+}
+
+.area-location-label {
+  color: #718096;
+  font-size: 12px;
+}
+
+.area-location-value {
+  color: #12304a;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: right;
+}
+
+
+/* =========================================================
+   FILTER BAR
+   ========================================================= */
+
+.area-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 20px;
+
+  background: #f8fafc;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.area-filter-label {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.area-filter-select {
+  min-width: 160px;
+  padding: 8px 11px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+
+  background: #ffffff;
+
+  color: #334155;
+  font-size: 12px;
+
+  outline: none;
+}
+
+.area-filter-select:focus {
+  border-color: #005a9c;
+}
+
+
+/* =========================================================
+   FOOTER / DATA SOURCE
+   ========================================================= */
+
+.area-data-source {
+  margin-top: 16px;
+
+  color: #94a3b8;
+  font-size: 11px;
+  text-align: right;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .area-comparison-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .area-comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .area-comparison-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .area-comparison-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .area-comparison-title {
+    font-size: 23px;
+  }
+
+  .area-comparison-panel-header {
+    padding: 15px;
+  }
+
+  .area-filter-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .area-filter-select {
+    width: 100%;
+  }
+
+}

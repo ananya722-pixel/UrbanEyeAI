@@ -1,0 +1,335 @@
+.pothole-page {
+  width: 100%;
+  min-height: calc(100vh - 94px);
+  padding: 28px 32px 40px;
+  box-sizing: border-box;
+  background: #f4f6f8;
+}
+
+.pothole-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.pothole-label,
+.pothole-panel-label {
+  color: #005a9c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pothole-label { margin-bottom: 7px; }
+
+.pothole-header h1 {
+  margin: 0;
+  color: #12304a;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.pothole-header p {
+  margin: 8px 0 0;
+  max-width: 760px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pothole-live-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  background: #fff;
+  border: 1px solid #cbd5df;
+  border-radius: 4px;
+  color: #12304a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  white-space: nowrap;
+}
+
+.pothole-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16803c;
+}
+
+.pothole-error {
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border: 1px solid #efc5c1;
+  border-left: 4px solid #b42318;
+  background: #fff5f4;
+  color: #8f1d17;
+  font-size: 13px;
+}
+
+.pothole-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.pothole-stat-card {
+  min-height: 125px;
+  padding: 19px 20px;
+  background: #fff;
+  border: 1px solid #d7dee5;
+  border-radius: 5px;
+}
+
+.pothole-stat-card > span {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+}
+
+.pothole-stat-card > strong {
+  display: block;
+  margin-top: 13px;
+  color: #12304a;
+  font-size: 30px;
+}
+
+.pothole-stat-card small {
+  display: block;
+  margin-top: 10px;
+  color: #7b8794;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.pothole-danger { color: #b42318 !important; }
+
+.pothole-panel {
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d7dee5;
+  border-radius: 5px;
+}
+
+.pothole-panel-header {
+  min-height: 72px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #e2e7ec;
+}
+
+.pothole-panel-label { margin-bottom: 5px; }
+
+.pothole-panel-header h2 {
+  margin: 0;
+  color: #12304a;
+  font-size: 18px;
+}
+
+.pothole-panel-header p {
+  margin: 5px 0 0;
+  color: #718096;
+  font-size: 12px;
+}
+
+.pothole-panel-badge {
+  padding: 7px 11px;
+  border: 1px solid #cbd5df;
+  border-radius: 4px;
+  background: #f8fafc;
+  color: #005a9c;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pothole-detection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.pothole-detection-card {
+  padding: 16px;
+  border: 1px solid #d7dee5;
+  border-radius: 4px;
+  background: #f8fafc;
+}
+
+.pothole-detection-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pothole-detection-top strong { color: #12304a; font-size: 14px; }
+.pothole-detection-top span { color: #005a9c; font-size: 12px; font-weight: 700; }
+
+.pothole-confidence-track {
+  height: 6px;
+  margin-top: 14px;
+  overflow: hidden;
+  background: #dfe7ed;
+  border-radius: 10px;
+}
+
+.pothole-confidence-fill {
+  height: 100%;
+  background: #005a9c;
+  border-radius: 10px;
+}
+
+.pothole-bbox {
+  margin-top: 12px;
+  color: #718096;
+  font-size: 10px;
+}
+
+.pothole-two-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+}
+
+.pothole-two-column .pothole-panel { margin-bottom: 20px; }
+
+.pothole-class-list { padding: 8px 20px 12px; }
+
+.pothole-class-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.pothole-class-row:last-child { border-bottom: none; }
+.pothole-class-row > div { display: flex; flex-direction: column; gap: 4px; }
+.pothole-class-row strong { color: #12304a; font-size: 12px; }
+.pothole-class-row span { color: #718096; font-size: 10px; }
+.pothole-class-count { font-size: 18px !important; color: #005a9c !important; }
+
+.pothole-event-details { padding: 15px 20px 20px; }
+
+.pothole-event-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.pothole-event-details > div:last-child { border-bottom: none; }
+.pothole-event-details span { color: #718096; font-size: 11px; }
+.pothole-event-details strong { color: #12304a; font-size: 11px; text-align: right; }
+
+.pothole-empty {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  color: #718096;
+  text-align: center;
+  font-size: 12px;
+}
+
+.pothole-empty strong { color: #12304a; font-size: 13px; }
+
+.pothole-table-wrap { width: 100%; overflow-x: auto; }
+
+.pothole-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+}
+
+.pothole-table th {
+  padding: 12px 17px;
+  background: #f7f9fb;
+  border-bottom: 1px solid #d7dee5;
+  color: #64748b;
+  text-align: left;
+  font-size: 9px;
+  letter-spacing: .8px;
+}
+
+.pothole-table td {
+  padding: 14px 17px;
+  border-bottom: 1px solid #e8edf1;
+  color: #4a5568;
+  font-size: 11px;
+}
+
+.pothole-table tbody tr:hover { background: #f8fafc; }
+.pothole-table td strong { color: #12304a; }
+
+.pothole-severity {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 3px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.pothole-severity.high,
+.pothole-severity.critical { background: #fff1ef; color: #b42318; }
+.pothole-severity.medium { background: #fff8e8; color: #9a6700; }
+.pothole-severity.low,
+.pothole-severity.normal { background: #edf8f1; color: #16803c; }
+
+.pothole-data-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 13px 15px;
+  border: 1px solid #d7dee5;
+  border-radius: 4px;
+  background: #eaf3f8;
+  color: #536575;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.pothole-data-note strong {
+  color: #12304a;
+  font-size: 9px;
+  letter-spacing: .7px;
+}
+
+.pothole-average {
+  margin-left: auto;
+  color: #005a9c;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .pothole-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pothole-detection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 850px) {
+  .pothole-two-column { grid-template-columns: 1fr; gap: 0; }
+}
+
+@media (max-width: 700px) {
+  .pothole-page { padding: 20px 16px 30px; }
+  .pothole-header { flex-direction: column; }
+  .pothole-stat-grid,
+  .pothole-detection-grid { grid-template-columns: 1fr; }
+  .pothole-panel-header { align-items: flex-start; flex-direction: column; }
+  .pothole-average { margin-left: 0; width: 100%; }
+}
